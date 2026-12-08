@@ -69,6 +69,8 @@ React Native · REST APIs · JWT auth · Firestore · Realtime Database · Web C
 
 <br/><br/>
 
+<img src="assets/metro-map.svg" alt="My repositories as a metro map, one line per language" width="100%" />
+
 <img src="https://raw.githubusercontent.com/abhishekdhautre/abhishekdhautre/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
