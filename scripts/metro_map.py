@@ -11,7 +11,8 @@ COLORS = {"JavaScript":"#f1e05a","TypeScript":"#3178c6","HTML":"#e34c26","CSS":"
 LIME = "#b9ef6a"
 W, H, CX, CY = 1200, 520, 600, 262
 # (side, y) slots, filled in order of repo count
-SLOTS = [(1,110),(-1,110),(1,414),(-1,414),(1,262),(-1,262)]
+SLOTS = [(1,150),(-1,150),(1,374),(-1,374),(1,262),(-1,262)]
+FEATURED = ["skill-circle","private-coded-chat","fixit","faculty-expense-tracker","smart-notes"]
 
 def get(url, token=None, raw=False):
     req = urllib.request.Request(url, headers={"User-Agent":"metro-map","Accept":"application/vnd.github+json"})
@@ -27,8 +28,13 @@ def build(user, repos, avatar_b64):
     own = [r for r in repos if not r.get("fork") and not r.get("archived")
            and r.get("language") and r["name"].lower() != user.lower()]
     groups = {}
+    def rank(r):
+        n = r["name"].lower()
+        return (0, FEATURED.index(n)) if n in FEATURED else (1, 0)
     for r in sorted(own, key=lambda r: r.get("pushed_at",""), reverse=True):
         groups.setdefault(r["language"], []).append(r)
+    for g in groups.values():
+        g.sort(key=rank)
     langs = sorted(groups, key=lambda l: (-len(groups[l]), l))[:len(SLOTS)]
     out = []
     a = out.append
@@ -45,7 +51,7 @@ def build(user, repos, avatar_b64):
         col = COLORS.get(lang, "#9a9a95")
         dy = y - CY
         x0 = CX + side * 52
-        x1 = CX + side * 110
+        x1 = CX + side * 70
         x2 = x1 + side * abs(dy)
         first = x2 + side * 70 if dy else x1 + side * 60
         limit = CX + side * (CX - 165)          # last stop must stay inside the card
