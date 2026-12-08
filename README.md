@@ -52,7 +52,8 @@ React Native · REST APIs · JWT auth · Firestore · Realtime Database · Web C
 | 🔐 **[Private Coded Chat](https://github.com/abhishekdhautre/Private-Coded-Chat)** | Two-person messaging app with client-side AES-256-GCM encryption, PBKDF2 key derivation, and disappearing messages. | Next.js · TypeScript · Firebase · Web Crypto |
 | 🔧 **[FixIt](https://github.com/abhishekdhautre/Fixit)** | React Native app that makes household repair guidance easier to find and follow. | React Native · Firebase · Firestore |
 | 💸 **[Faculty Expense Tracker](https://github.com/abhishekdhautre/Faculty-Expense-Tracker)** | Role-based workflow for advances, settlements, and reimbursements, replacing a manual paper process. | React · Firebase · MySQL |
-| 📝 **[Smart Notes](https://github.com/abhishekdhautre/Smart-Notes)** | <!-- TODO: confirm exact description from portfolio --> AI-assisted notes and document Q&A. | TypeScript |
+| 🏘️ **Society Management App** | Resident app for notices, payments, QR visitor entry and digital receipts, with role-based access and 20+ REST APIs. Live on the App Store and Google Play. | React Native · Spring Boot · PostgreSQL · MongoDB |
+| 📝 **[Smart Notes](https://github.com/abhishekdhautre/Smart-Notes)** | AI-powered document Q&A using retrieval-augmented generation (RAG). | TypeScript |
 
 <div align="center">
 <a href="https://abhishek-dhautre-portfolio.vercel.app"><b>▶ See them all in my 3D portfolio</b></a>
@@ -62,12 +63,7 @@ React Native · REST APIs · JWT auth · Firestore · Realtime Database · Web C
 
 ## 📊 GitHub at a glance
 
-> Stats cards below depend on third-party services (github-readme-stats.vercel.app and streak-stats.demolab.com) that can fail or be rate-limited. They may not render on every page load.
-
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abhishekdhautre&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b9ef6a&icon_color=b9ef6a&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekdhautre&layout=compact&hide_border=true&bg_color=0d1117&title_color=b9ef6a&text_color=c9d1d9" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=abhishekdhautre&theme=dark&hide_border=true&background=0D1117&ring=B9EF6A&fire=B9EF6A&currStreakLabel=B9EF6A" alt="GitHub streak" />
 
